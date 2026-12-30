@@ -1,0 +1,9 @@
+﻿node_modules/
+dist/
+.env
+.env.local
+.DS_Store
+
+src/*.backup
+src/*.backup2
+src/*corrupted-backup
